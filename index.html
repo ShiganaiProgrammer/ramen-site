@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>NAGOYA RAMEN</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;700;900&display=swap" rel="stylesheet">
+</head>
+<body>
+  <div class="hero-filter">
+    <div class="type-buttons" id="typeButtons">
+      <button class="type-btn active" data-type="all">すべて</button>
+      <button class="type-btn" data-type="二郎系">二郎系</button>
+      <button class="type-btn" data-type="豚骨">豚骨</button>
+      <button class="type-btn" data-type="塩">塩</button>
+      <button class="type-btn" data-type="醤油">醤油</button>
+      <button class="type-btn" data-type="魚介">魚介</button>
+      <button class="type-btn" data-type="その他">その他</button>
+    </div>
+  </div>
+
+  <main class="container">
+    <div class="ramen-grid" id="ramenGrid"></div>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2026 NAGOYA RAMEN</p>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

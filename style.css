@@ -1,0 +1,278 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Noto Sans JP", sans-serif;
+  background: #121210;
+  color: #c8c0b8;
+  line-height: 1.6;
+}
+
+.hero-filter {
+  padding: 48px 24px 32px;
+  display: flex;
+  justify-content: center;
+}
+
+.type-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  justify-content: center;
+}
+
+.type-btn {
+  padding: 6px 14px;
+  border: 1px solid #3a3834;
+  border-radius: 4px;
+  background: transparent;
+  color: #6a6258;
+  font-size: 0.8rem;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+  transition: background 0.12s, color 0.12s, border-color 0.12s;
+  letter-spacing: 0.04em;
+}
+
+.type-btn:hover {
+  color: #b0a89c;
+  border-color: #5a5248;
+}
+
+.type-btn.active {
+  background: #c49850;
+  border-color: #c49850;
+  color: #121210;
+}
+
+.container {
+  max-width: 1160px;
+  margin: 0 auto;
+  padding: 0 20px 80px;
+}
+
+.ramen-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 16px;
+}
+
+.ramen-card {
+  background: #121210;
+  overflow: hidden;
+  cursor: pointer;
+  transition: background 0.2s;
+  display: flex;
+  flex-direction: column;
+}
+
+.ramen-card:hover {
+  background: #1a1816;
+}
+
+.ramen-img-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.ramen-card img {
+  width: 100%;
+  height: 240px;
+  object-fit: cover;
+  display: block;
+  background: #1e1c1a;
+  transition: transform 0.4s ease;
+}
+
+.ramen-card:hover img {
+  transform: scale(1.05);
+}
+
+.ramen-img-switchable {
+  cursor: pointer;
+}
+
+.img-dots {
+  position: absolute;
+  bottom: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 5px;
+}
+
+.dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.25);
+  transition: background 0.15s;
+}
+
+.dot.active {
+  background: #c49850;
+}
+
+.view-label {
+  position: absolute;
+  bottom: 12px;
+  right: 10px;
+  background: #c49850;
+  color: #121210;
+  font-size: 0.68rem;
+  font-weight: 700;
+  padding: 3px 10px;
+  border-radius: 3px;
+  opacity: 0;
+  transform: translateY(5px);
+  transition: opacity 0.2s, transform 0.2s;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.ramen-card:hover .view-label {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.ramen-card-body {
+  padding: 16px 18px 18px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.ramen-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+  gap: 8px;
+}
+
+.ramen-name {
+  font-size: 1.05rem;
+  font-weight: 900;
+  letter-spacing: 0.03em;
+  color: #e0d8cc;
+  flex-shrink: 0;
+}
+
+.ramen-card-header .tag-area {
+  font-size: 0.85rem;
+  text-align: right;
+  flex-shrink: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.ramen-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  margin-bottom: 6px;
+}
+
+.tag {
+  display: inline-block;
+  padding: 1px 7px;
+  border-radius: 2px;
+  font-size: 0.65rem;
+  font-weight: 700;
+}
+
+.tag-area {
+  background: #2a2622;
+  color: #c8b8a8;
+  font-size: 0.8rem;
+}
+
+.tag-type {
+  background: #2a2218;
+  color: #c49850;
+}
+
+.ramen-description {
+  font-size: 0.78rem;
+  color: #7a7268;
+  margin-bottom: 8px;
+  line-height: 1.6;
+  flex: 1;
+}
+
+.ramen-meta {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 0.75rem;
+  color: #5a5248;
+}
+
+.ramen-price {
+  color: #c49850;
+  font-weight: 900;
+  font-size: 0.95rem;
+}
+
+.no-result {
+  grid-column: 1 / -1;
+  text-align: center;
+  padding: 80px 20px;
+  color: #5a5248;
+  font-size: 1rem;
+}
+
+.guide-btn-wrap {
+  grid-column: 1 / -1;
+  text-align: center;
+}
+
+.guide-btn {
+  display: inline-block;
+  padding: 10px 28px;
+  border: 1px solid #c49850;
+  border-radius: 4px;
+  color: #c49850;
+  font-size: 0.82rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: background 0.12s, color 0.12s;
+  letter-spacing: 0.04em;
+}
+
+.guide-btn:hover {
+  background: #c49850;
+  color: #121210;
+}
+
+.footer {
+  text-align: center;
+  padding: 30px;
+  color: #3a3632;
+  font-size: 0.78rem;
+}
+
+@media (max-width: 640px) {
+  .hero-filter {
+    padding: 32px 16px 24px;
+  }
+
+  .ramen-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .ramen-card img {
+    height: 200px;
+  }
+
+  .type-btn {
+    font-size: 0.75rem;
+    padding: 5px 10px;
+  }
+}
