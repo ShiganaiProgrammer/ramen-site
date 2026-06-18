@@ -379,4 +379,23 @@ body {
     font-size: 0.75rem;
     padding: 5px 10px;
   }
+
+  .guide-table {
+    min-width: 0;
+    font-size: 0.6rem;
+  }
+
+  .guide-table th,
+  .guide-table td {
+    padding: 5px 3px;
+  }
+
+  .guide-table th:nth-child(2),
+  .guide-table td:nth-child(2) {
+    display: none;
+  }
+
+  .guide-content {
+    padding: 12px 14px;
+  }
 }
