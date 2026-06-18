@@ -214,6 +214,14 @@ body {
   color: #5a5248;
 }
 
+.ramen-recommend {
+  font-size: 0.78rem;
+  color: #d4a84a;
+  font-weight: 700;
+  margin-bottom: 8px;
+  letter-spacing: 0.03em;
+}
+
 .ramen-price {
   color: #c49850;
   font-weight: 900;
@@ -228,9 +236,8 @@ body {
   font-size: 1rem;
 }
 
-.guide-btn-wrap {
+.guide-wrap {
   grid-column: 1 / -1;
-  text-align: center;
 }
 
 .guide-btn {
@@ -238,17 +245,114 @@ body {
   padding: 10px 28px;
   border: 1px solid #c49850;
   border-radius: 4px;
+  background: transparent;
   color: #c49850;
   font-size: 0.82rem;
   font-weight: 700;
-  text-decoration: none;
+  font-family: inherit;
+  cursor: pointer;
   transition: background 0.12s, color 0.12s;
   letter-spacing: 0.04em;
+  width: 100%;
+  text-align: center;
 }
 
 .guide-btn:hover {
   background: #c49850;
   color: #121210;
+}
+
+.guide-btn.open {
+  background: #c49850;
+  color: #121210;
+  border-radius: 4px 4px 0 0;
+}
+
+.guide-content {
+  display: none;
+  background: #1a1816;
+  border: 1px solid #c49850;
+  border-top: none;
+  border-radius: 0 0 4px 4px;
+  padding: 18px 22px;
+  margin-bottom: 8px;
+}
+
+.guide-content.open {
+  display: block;
+}
+
+.guide-content h3 {
+  color: #c49850;
+  font-size: 0.9rem;
+  margin: 12px 0 6px;
+}
+
+.guide-content h3:first-child {
+  margin-top: 0;
+}
+
+.guide-note {
+  font-size: 0.82rem;
+  color: #c49850;
+  padding: 8px 0 4px;
+  margin-bottom: 8px;
+  border-top: 1px solid #2a2622;
+}
+
+.guide-content ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px;
+}
+
+.guide-content li {
+  font-size: 0.78rem;
+  color: #b0a89c;
+  padding: 3px 0;
+  padding-left: 14px;
+  position: relative;
+}
+
+.guide-content li::before {
+  content: "・";
+  position: absolute;
+  left: 0;
+  color: #c49850;
+}
+
+.guide-table-wrap {
+  overflow-x: auto;
+  margin-bottom: 14px;
+}
+
+.guide-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.75rem;
+  min-width: 480px;
+}
+
+.guide-table th {
+  background: #2a2218;
+  color: #c49850;
+  font-weight: 700;
+  padding: 8px 6px;
+  text-align: center;
+  border: 1px solid #3a3228;
+  white-space: nowrap;
+}
+
+.guide-table td {
+  color: #b0a89c;
+  padding: 8px 6px;
+  border: 1px solid #3a3228;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.guide-table tr:hover td {
+  background: #22201c;
 }
 
 .footer {
