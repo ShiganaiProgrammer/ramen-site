@@ -8,7 +8,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230110/23094216/",
-    image: "images/大曽根二郎.jpg"
+    image: "images/oozone-jiro.jpg"
   },
   {
     id: 2,
@@ -19,7 +19,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230102/23036662/",
-    image: "images/ラーメン大.jpg"
+    image: "images/ramen-dai.jpg"
   },
   {
     id: 3,
@@ -30,7 +30,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230105/23075618/",
-    image: "images/エボシ.jpg"
+    image: "images/eboshi.jpg"
   },
   {
     id: 4,
@@ -41,7 +41,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230113/23084564/",
-    image: "images/店名.jpg"
+    image: "images/tenmei.jpg"
   },
   {
     id: 5,
@@ -52,7 +52,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230112/23077086/",
-    image: "images/すぐれ.jpg",
+    image: "images/sugure.jpg",
     recommend: ["チャーシュー丼", "焼あご豚骨黒香味麺", "焼あご白湯つけ蕎麦"]
   },
   {
@@ -64,7 +64,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230111/23051861/",
-    image: "images/一陽軒.jpg",
+    image: "images/ichiyouken.jpg",
     recommend: ["特上豚骨"]
   },
   {
@@ -76,8 +76,8 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230112/23072604/",
-    image: "images/緋彩淡麗.jpg",
-    images: ["images/緋彩淡麗.jpg", "images/緋彩濃厚塩.jpg"],
+    image: "images/hisai-tanrei.jpg",
+    images: ["images/hisai-tanrei.jpg", "images/hisai-noukou-shio.jpg"],
     recommend: ["淡麗(濃厚)えびそば塩(醤油)"]
   },
   {
@@ -89,7 +89,7 @@ const ramenShops = [
     price: "",
     hours: "昼のみ",
     url: "https://tabelog.com/aichi/A2301/A230112/23050560/",
-    image: "images/雫.jpg",
+    image: "images/shizuku.jpg",
     recommend: ["あじ玉汐そば"]
   },
   {
@@ -101,7 +101,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230105/23072095/",
-    image: "images/かざみどり.jpg",
+    image: "images/kazamidori.jpg",
     recommend: ["濃厚塩"]
   },
   {
@@ -113,7 +113,7 @@ const ramenShops = [
     price: "",
     hours: "昼のみ？",
     url: "https://tabelog.com/aichi/A2301/A230108/23085947/",
-    image: "images/尊.jpg",
+    image: "images/mikoto.jpg",
     recommend: ["つけ麺塩"]
   },
   {
@@ -125,7 +125,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230108/23089594/",
-    image: "images/荒畑.jpg"
+    image: "images/arahatake.jpg"
   },
   {
     id: 12,
@@ -136,7 +136,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230105/23071035/",
-    image: "images/幸先坂.jpg",
+    image: "images/saisakizaka.jpg",
     recommend: ["はまぐりだしの醤油らぁめん"]
   },
   {
@@ -148,7 +148,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230112/23002622/",
-    image: "images/人生餃子.jpg",
+    image: "images/jinsei-gyoza.jpg",
     recommend: ["皿台湾"]
   },
   {
@@ -160,7 +160,7 @@ const ramenShops = [
     price: "",
     hours: "昼のみ",
     url: "https://tabelog.com/aichi/A2301/A230108/23000417/",
-    image: "images/好陽軒.jpg"
+    image: "images/kouyouken.jpg"
   },
   {
     id: 16,
@@ -171,7 +171,7 @@ const ramenShops = [
     price: "",
     hours: "",
     url: "https://tabelog.com/aichi/A2301/A230105/23094093/",
-    image: "images/桐麺.jpg",
+    image: "images/kirimen.jpg",
     recommend: ["こってりつけ麺"]
   },
 
